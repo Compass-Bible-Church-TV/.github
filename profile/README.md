@@ -18,7 +18,7 @@ The Technology & Media Team exists to glorify God as we support and amplify the 
 2. **Media Pipelines & Distribution:** Video-on-demand (VOD), live-streaming infrastructure, post-production workflows, media asset management, and digital content delivery systems.
 3. **Software & Infrastructure:** Software development and support, network engineering, church management systems, IT infrastructure, and data security.
 
-## How we work
+## ChurchOps - How we operate as a team and with technology
 
 We're one part of the church's support staff, and every event runs through a shared lifecycle (a work in progress):
 
