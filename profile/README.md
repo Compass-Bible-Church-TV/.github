@@ -24,7 +24,12 @@ We're one part of the church's support staff, and every event runs through a sha
 
 **Schedule → Plan → Run → Distribute → Insights → Retrospective**, with **Comms** running alongside from the moment an event is on the calendar.
 
-- **How we work:** [the map](https://github.com/Compass-Bible-Church-TV/cbc-how-we-work) of the church-wide operating model and event lifecycle, and who does what (members only).
+Four knowledge bases map how it all works today, each from its own angle, as the groundwork for an intelligent, integrated event digital media supply chain (members only):
+
+- **[How We Work](https://github.com/Compass-Bible-Church-TV/cbc-how-we-work):** the church-wide operating model and event lifecycle, and who does what, in plain language.
+- **[How We Integrate](https://github.com/Compass-Bible-Church-TV/cbc-how-we-integrate):** the church's software systems, how we reach each one, and how the same information lines up across them.
+- **[How We Run](https://github.com/Compass-Bible-Church-TV/cbc-how-we-run):** the production gear in each room, and how it's run for live events, livestreams and recordings.
+- **[How We Network](https://github.com/Compass-Bible-Church-TV/cbc-how-we-network):** the on-site networks the gear and staff run on (restricted to the people who maintain them).
 
 ## How we build software
 
